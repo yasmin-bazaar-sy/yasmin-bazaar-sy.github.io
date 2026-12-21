@@ -4,10 +4,13 @@
 <meta charset="utf-8">
 <title>Symart Syria</title>
 <link rel="canonical" href="https://symart-syria.github.io/privacy.html">
-<script>location.replace("https://symart-syria.github.io" + location.pathname + location.search + location.hash);</script>
-<meta http-equiv="refresh" content="0; url=https://symart-syria.github.io/privacy.html">
+<script>
+var target = "https://symart-syria.github.io" + window.location.pathname + window.location.search + window.location.hash;
+window.location.replace(target);
+</script>
 </head>
 <body>
-<p>انتقل الموقع إلى <a href="https://symart-syria.github.io/privacy.html">https://symart-syria.github.io/privacy.html</a></p>
+<p>انتقل الموقع إلى <a id="target-link" href="https://symart-syria.github.io/privacy.html">https://symart-syria.github.io/privacy.html</a></p>
+<script>document.getElementById("target-link").href = target;</script>
 </body>
 </html>
