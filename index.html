@@ -1,16 +1,17 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Symart Syria</title>
-<link rel="canonical" href="https://symart-syria.github.io/">
 <script>
-var target = "https://symart-syria.github.io" + window.location.pathname + window.location.search + window.location.hash;
-window.location.replace(target);
+  // Preserve the full query string and hash (e.g. ?claim=...) when
+  // moving from the old domain to the current site.
+  location.replace("https://symart-syria.github.io/" +
+    location.search + location.hash);
 </script>
 </head>
 <body>
-<p>انتقل الموقع إلى <a id="target-link" href="https://symart-syria.github.io/">https://symart-syria.github.io/</a></p>
-<script>document.getElementById("target-link").href = target;</script>
+<p>انتقل الموقع إلى <a href="https://symart-syria.github.io/">https://symart-syria.github.io/</a></p>
 </body>
 </html>
